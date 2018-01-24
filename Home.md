@@ -1,6 +1,6 @@
 Welcome to the Flickr wiki!
 
-* Component Hierarchy
+* [Component Hierarchy](https://github.com/dahveed15/Flickr/wiki/Component-Hierarchy)
 * Database Schema
 * MVP List
 * Routes

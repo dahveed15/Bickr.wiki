@@ -2,7 +2,7 @@
 
 # General
 * App
- * NavBar
+ * * NavBar
  * MainPage
  * Footer
 

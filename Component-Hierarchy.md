@@ -1,1 +1,4 @@
-Component Hierarchy
+# Flickr Component Hierarchy
+
+# # General
+* App

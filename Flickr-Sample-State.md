@@ -1,0 +1,39 @@
+{
+  entities: {
+    users: {
+      10: {
+        id: 10,
+        username: "dahveed15",
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+      }
+      15: {
+        id: 15,
+        username: "achong",
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+      }
+    },
+    ui: {
+      loading: true/false
+    },
+    photos: {
+      1: {
+        id: 1,
+        body: "users are cool",
+        author_id: 11,
+        likes: 12,
+        current_user_faves: false
+      },
+      2: {
+        id: 2,
+        body: "users like photos",
+        author_id: 15,
+        likes: 10,
+        current_user_faves: true
+      }
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      loginForm: ["Login body cannot be blank"]
+    }
+  }
+}

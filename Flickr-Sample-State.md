@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       10: {
@@ -36,4 +36,4 @@
       loginForm: ["Login body cannot be blank"]
     }
   }
-}
+}`

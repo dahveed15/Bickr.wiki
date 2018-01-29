@@ -29,18 +29,18 @@
 | updated_at | datetime   | null false                       |
 
 ## comments
-|column name | data type  | details |
-| ---------- | ---------- | ------- |
-| id         | integer    | null false, primary key |
-| user_id    | integer    | null false, indexed, foreign key |
+|column name  | data type  | details                          |
+| ----------  | ---------- | -------                          |
+| id          | integer    | null false, primary key          |
+| user_id     | integer    | null false, indexed, foreign key |
 | photo_id    | integer    | null false, indexed, foreign key |
 | album_id    | integer    | null false, indexed, foreign key |
-| created_at | datetime   | null false                  |
-| updated_at | datetime   | null false                  |
+| created_at  | datetime   | null false                       |
+| updated_at  | datetime   | null false                       |
 
 ## tags
-|column name | data type  | details |
-| ---------- | ---------- | ------- |
-| id         | integer    | null false, primary key |
+|column name | data type  | details                     |
+| ---------- | ---------- | -------                     |
+| id         | integer    | null false, primary key     |
 | created_at | datetime   | null false                  |
 | updated_at | datetime   | null false                  |

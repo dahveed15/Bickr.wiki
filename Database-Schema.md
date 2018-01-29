@@ -25,6 +25,7 @@
 | ---------- | ---------- | -------                          |
 | id         | integer    | null false, primary key          |
 | user_id    | integer    | null false, indexed, foreign key |
+| img_url    | string     | null false                       |
 | created_at | datetime   | null false                       |
 | updated_at | datetime   | null false                       |
 

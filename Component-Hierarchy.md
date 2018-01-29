@@ -2,13 +2,13 @@
 
 # General
 * App
-* * NavBar
-* * MainPage
-* * Footer
+  * NavBar
+  * MainPage
+  * Footer
 
 # Session Form
 * SessionFormContainer
-* * SessionForm
+  * SessionForm
 
 # Dashboard/Profile
 *  NavBar
@@ -19,13 +19,13 @@
 
 # Photo Show
 * PhotoShowContainer
-* * PhotoShow
+  * PhotoShow
 
 # Comment Form
 * CommentFormContainer
-* * CommentForm
+  * CommentForm
 
 # Photo Search
 * PhotoSearchIndexContainer
-* * PhotoSearchIndex
-* * * PhotoSearchIndexItem
+  * PhotoSearchIndex
+    * PhotoSearchIndexItem

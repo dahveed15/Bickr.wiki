@@ -1,4 +1,4 @@
-# Flickr Routes
+# Bickr Routes
 ## Frontend Routes
 
 * `/login`

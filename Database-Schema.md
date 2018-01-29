@@ -38,9 +38,11 @@
 | created_at  | datetime   | null false                       |
 | updated_at  | datetime   | null false                       |
 
+# Bonus
 ## tags
 |column name | data type  | details                     |
 | ---------- | ---------- | -------                     |
 | id         | integer    | null false, primary key     |
+| name  | string | null false|
 | created_at | datetime   | null false                  |
 | updated_at | datetime   | null false                  |

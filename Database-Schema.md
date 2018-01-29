@@ -14,6 +14,6 @@
 |column name | data type  | details |
 | ---------- | ---------- | ------- |
 
-## Tags
+## tags
 |column name | data type  | details |
 | ---------- | ---------- | ------- |

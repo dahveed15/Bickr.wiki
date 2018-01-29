@@ -14,7 +14,7 @@
 *  NavBar
 *  Categories bar for All Activity, people, and groups
 *  PhotosIndex
-*  PhotosIndexItem
+  * PhotosIndexItem
 *  SearchBar
 
 # Photo Show

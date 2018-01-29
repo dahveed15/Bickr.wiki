@@ -6,8 +6,8 @@
 * `/feed` - photo feed, homepage
 * `/users/:userId` - user profile
 * `/photos/new` - upload/create a photo
-* `/chirps/:chirpId` - show a photo
-* `/chirps/:chirpId/edit` - update a photo
+* `/photos/:photoId` - show a photo
+* `/photos/:photoId/edit` - update a photo
 
 ## API Endpoints
 ### users

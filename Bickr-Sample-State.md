@@ -1,4 +1,11 @@
 ```{
+  ui: {
+      loading: true/false
+    },
+  errors: {
+      login: ["Incorrect username/password combination"],
+      loginForm: ["Login body cannot be blank"]
+    },
   entities: {
     users: {
       10: {
@@ -12,9 +19,7 @@
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
       }
     },
-    ui: {
-      loading: true/false
-    },
+    
     photos: {
       1: {
         id: 1,
@@ -31,9 +36,6 @@
         current_user_faves: true
       }
     },
-    errors: {
-      login: ["Incorrect username/password combination"],
-      loginForm: ["Login body cannot be blank"]
-    }
+    
   }
 }

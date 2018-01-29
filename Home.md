@@ -1,8 +1,8 @@
-Welcome to the Flickr wiki!
+Welcome to the Bickr wiki!
 
-# Flickr Proposal
+# Bickr Proposal
 
-[Flickr Heroku]()
+[Bickr Heroku]()
 * [Component Hierarchy](https://github.com/dahveed15/Flickr/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/dahveed15/Flickr/wiki/Database-Schema)
 * [MVP List](https://github.com/dahveed15/Flickr/wiki/MVP-List)

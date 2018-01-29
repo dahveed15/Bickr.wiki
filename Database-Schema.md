@@ -1,6 +1,7 @@
 ## users
 |column name | data type  | details |
 | ---------- | ---------- | ------- |
+| id         | integer    | not null, primary key |
 
 ## photos
 |column name | data type  | details |

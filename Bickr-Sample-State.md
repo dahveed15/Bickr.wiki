@@ -20,14 +20,14 @@
         id: 1,
         body: "users are cool",
         author_id: 11,
-        likes: 12,
+        faves: 12,
         current_user_faves: false
       },
       2: {
         id: 2,
         body: "users like photos",
         author_id: 15,
-        likes: 10,
+        faves: 10,
         current_user_faves: true
       }
     },

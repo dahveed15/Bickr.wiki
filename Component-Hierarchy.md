@@ -12,10 +12,10 @@
 
 # Dashboard/Profile
 *  NavBar
-*  Search for photos, people, or groups
 *  Categories bar for All Activity, people, and groups
 *  PhotosIndex
 *  PhotosIndexItem
+*  SearchBar
 
 # Photo Show
 * PhotoShowContainer

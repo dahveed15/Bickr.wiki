@@ -1,5 +1,8 @@
 Homepage (not signed in)
 ![](https://i.imgur.com/GMQ74n9.png)
 
-DashBoard
+DashBoard/User Profile
 ![](https://i.imgur.com/RUpgRqb.png)
+
+Image Example
+![](https://i.imgur.com/yzajz9W.png)

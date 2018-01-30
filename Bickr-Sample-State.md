@@ -19,19 +19,26 @@
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
       }
     },
-    
+    albums: {
+      100: {
+          id: 100,
+          user_id: 10
+      }
+    }
     photos: {
       1: {
         id: 1,
         body: "users are cool",
-        author_id: 11,
+        user_id: 11,
+        album_id: 17,
         faves: 12,
         current_user_faves: false
       },
       2: {
         id: 2,
         body: "users like photos",
-        author_id: 15,
+        user_id: 15,
+        album_id: 20,
         faves: 10,
         current_user_faves: true
       }

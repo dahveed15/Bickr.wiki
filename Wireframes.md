@@ -6,3 +6,6 @@ DashBoard/User Profile
 
 Image Example
 ![](https://i.imgur.com/yzajz9W.png)
+
+Sign Up Form
+![](https://i.imgur.com/akCh8Tk.png)

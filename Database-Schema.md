@@ -34,8 +34,8 @@
 | ----------  | ---------- | -------                          |
 | id          | integer    | null false, primary key          |
 | user_id     | integer    | null false, indexed, foreign key |
-| photo_id    | integer    | null false, indexed, foreign key |
-| album_id    | integer    | null false, indexed, foreign key |
+| imageable_id | integer | null false, foreign key |
+| imageable_type | string | null false |
 | created_at  | datetime   | null false                       |
 | updated_at  | datetime   | null false                       |
 

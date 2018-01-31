@@ -12,3 +12,6 @@ Sign Up Form
 
 Comment Example
 ![](https://i.imgur.com/YRuZVrs.png)
+
+Album Example
+![](https://i.imgur.com/sLV3B5q.png)

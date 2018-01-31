@@ -9,3 +9,6 @@ Image Example
 
 Sign Up Form
 ![](https://i.imgur.com/akCh8Tk.png)
+
+Comment Example
+![](https://i.imgur.com/YRuZVrs.png)

@@ -3,7 +3,7 @@ Welcome to the Bickr wiki!
 # Bickr Proposal
 
 [Bickr Heroku]()
-* [Component Hierarchy](https://github.com/dahveed15/Flickr/wiki/Component-Hierarchy)
+* [Component Hierarchy](http://bickr-aa.herokuapp.com/#/)
 * [Database Schema](https://github.com/dahveed15/Flickr/wiki/Database-Schema)
 * [MVP List](https://github.com/dahveed15/Flickr/wiki/MVP-List)
 * [Routes](https://github.com/dahveed15/Flickr/wiki/Routes)

@@ -2,7 +2,7 @@ Welcome to the Bickr wiki!
 
 # Bickr Proposal
 
-[Bickr Heroku]()
+[Bickr Heroku](http://bickr-aa.herokuapp.com/#/)
 * [Component Hierarchy](https://github.com/dahveed15/Bickr/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/dahveed15/Flickr/wiki/Database-Schema)
 * [MVP List](https://github.com/dahveed15/Flickr/wiki/MVP-List)

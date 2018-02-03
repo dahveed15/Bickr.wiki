@@ -31,7 +31,6 @@
         body: "users are cool",
         user_id: 11,
         album_id: 17,
-        faves: 12,
         current_user_faves: false
       },
       2: {
@@ -39,7 +38,6 @@
         body: "users like photos",
         user_id: 15,
         album_id: 20,
-        faves: 10,
         current_user_faves: true
       }
     },

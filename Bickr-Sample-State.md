@@ -22,7 +22,8 @@
     albums: {
       100: {
           id: 100,
-          user_id: 10
+          user_id: 10,
+          name: 'my first album'
       }
     }
     photos: {

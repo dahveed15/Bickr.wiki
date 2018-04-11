@@ -13,15 +13,22 @@
 ## API Endpoints
 ### users
 `GET /api/users` - returns the user information for the User Search feature
+
  `POST /api/session`
+
  `DELETE /api/session`
+
 `POST /api/users` - sign up
 
 ### albums
 `GET /api/albums` - dashboard of lots of albums
+
 `GET /api/albums/:id` - single album
+
 `POST /api/albums` - create an album
+
 `PATCH /api/albums/:id` - update an Album
+
 `DELETE /api/albums/:id` - delete an Album
 
 ### photos

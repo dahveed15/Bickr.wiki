@@ -44,4 +44,5 @@
 
 ### comments
 `POST /api/photos/:photo_id/comments`
+
 `DELETE /api/comments/:id`
